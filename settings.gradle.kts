@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "My First Android(Java Application"
+rootProject.name = "My First Android(Java Application)"
 include(":app")

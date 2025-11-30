@@ -32,6 +32,9 @@ private FragmentFirstBinding binding;
                 NavHostFragment.findNavController(FirstFragment.this)
                         .navigate(R.id.action_FirstFragment_to_SecondFragment)
         );
+        binding.buttonInput.setOnClickListener(v ->
+                NavHostFragment.findNavController(FirstFragment.this)
+                        .navigate(R.id.action_FirstFragment_to_InputFragment));
     }
 
 @Override
