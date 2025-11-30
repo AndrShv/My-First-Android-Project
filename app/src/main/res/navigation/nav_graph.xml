@@ -14,6 +14,10 @@
         <action
             android:id="@+id/action_FirstFragment_to_SecondFragment"
             app:destination="@id/SecondFragment" />
+
+        <action
+            android:id="@+id/action_FirstFragment_to_InputFragment"
+            app:destination="@+id/InputFragment" />
     </fragment>
     <fragment
         android:id="@+id/SecondFragment"
@@ -24,5 +28,32 @@
         <action
             android:id="@+id/action_SecondFragment_to_FirstFragment"
             app:destination="@id/FirstFragment" />
+
+        <action
+            android:id="@+id/action_SecondFragment_to_ThirdFragment"
+            app:destination="@+id/ThirdFragment" />
     </fragment>
+
+    <fragment
+        android:id="@+id/ThirdFragment"
+        android:label="@string/third_fragment_label"
+        android:name="com.example.myfirstandroidjavaapplication.ThirdFragment"
+        tools:layout="@layout/fragment_third" >
+
+
+        <action
+            android:id="@+id/action_ThirdFragment_to_SecondFragment"
+            app:destination="@id/SecondFragment" />
+
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/InputFragment"
+        android:name="com.example.myfirstandroidjavaapplication.InputFragment"
+        android:label="Input Fragment"
+        tools:layout="@layout/fragment_input">
+    </fragment>
+
+
 </navigation>
